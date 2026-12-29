@@ -1,4 +1,4 @@
-crewai
+crewai[litellm]
 ddgs
 streamlit
 python-dotenv
